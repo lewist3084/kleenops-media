@@ -1,0 +1,17 @@
+{
+  "name": "kleenops-media",
+  "description": "Server-side media derivatives for kleenops (video poster frames), isolated from the main functions codebase because it ships an ffmpeg binary.",
+  "engines": { "node": "22" },
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/videoThumbnail.test.js",
+    "audit": "node scripts/audit-video-thumbnails.js",
+    "backfill": "node scripts/backfill-video-thumbnails.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "firebase-admin": "^13.6.1",
+    "firebase-functions": "^7.0.5"
+  },
+  "private": true
+}
